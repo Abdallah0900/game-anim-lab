@@ -744,23 +744,23 @@ ctx.translate(<span class="n">0</span>, -up * <span class="n">120</span>);</pre>
     // حواجب تقيلة مايلة للوسط (نظرة جد)
     ctx.fillStyle = COL.black;
     ctx.save();
-    ctx.translate(-5.2, -5.4);
-    ctx.rotate(-0.22);
-    roundRect(ctx, -4.6, -1.5, 9.2, 3.1, 1.5);
+    ctx.translate(-5.4, -5.8);
+    ctx.rotate(-0.30);
+    roundRect(ctx, -5.2, -1.9, 10.4, 3.8, 1.9);
     ctx.fill();
     ctx.restore();
     ctx.save();
-    ctx.translate(5.2, -5.4);
-    ctx.rotate(0.22);
-    roundRect(ctx, -4.6, -1.5, 9.2, 3.1, 1.5);
+    ctx.translate(5.4, -5.8);
+    ctx.rotate(0.30);
+    roundRect(ctx, -5.2, -1.9, 10.4, 3.8, 1.9);
     ctx.fill();
     ctx.restore();
 
     // عينين
     ctx.fillStyle = "#20161c";
     ctx.beginPath();
-    ctx.arc(-4.7, -1.6, 1.7, 0, Math.PI * 2);
-    ctx.arc(4.7, -1.6, 1.7, 0, Math.PI * 2);
+    ctx.arc(-4.7, -2.2, 1.85, 0, Math.PI * 2);
+    ctx.arc(4.7, -2.2, 1.85, 0, Math.PI * 2);
     ctx.fill();
 
     // مناخير
@@ -793,7 +793,7 @@ ctx.translate(<span class="n">0</span>, -up * <span class="n">120</span>);</pre>
 
     // ------------------------------ العمامة ------------------------------
     ctx.save();
-    ctx.translate(0, (p.hairDy || 0) * 0.35);
+    ctx.translate(0, -4.2 + (p.hairDy || 0) * 0.35);
     // القاعدة البيضا
     ctx.fillStyle = COL.turban;
     ctx.beginPath();
